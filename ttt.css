@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: url('ttt.jpg') repeat;
+  font-family: 'Roboto Slab', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ddd;
+  background-color: #121212; 
+#game-container {
+  background: #2c2c2ccc;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+  border-radius: 12px;
+  width: 450px;        
+  padding: 30px;
+  user-select: none;
+  color: #ddd;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 1.5px;
+  color: #e0e0e0;
+}
+
+#mode-select {
+  text-align: center;
+  margin-bottom: 15px;
+  white-space: nowrap;
+}
+#mode-select label {
+  margin: 0 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-block;
+}
+#mode-select input {
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 130px);
+  grid-template-rows: repeat(3, 130px);
+  gap: 15px;
+  margin: 20px auto;
+}
+.cell {
+  background: #4a4a4a;
+  color: silver;  
+  border-radius: 20px;
+  box-shadow: inset 0 5px 8px #222222;
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 130px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.cell:hover:not(.disabled) {
+  background: linear-gradient(145deg, #c0c0c0, #a9a9a9);
+  color: #f0f0f0; 
+  box-shadow: 0 0 12px silver;
+}
+
+.cell.disabled {
+  cursor: default;
+  color: #999;
+}
+.win {
+  background-color: #82c91e;
+  color: white;
+  box-shadow: 0 0 15px #82c91eff;
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+#scoreboard {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+.score {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #cfd8dc;
+}
+
+#message {
+  text-align: center;
+  font-weight: 700;
+  margin-top: 20px;
+  height: 26px;
+  color: #f39c12;
+}
+
+#reset-btn {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 15px auto 0;
+  display: block;
+  box-shadow: 0 4px 8px rgba(44, 62, 80, 0.4);
+  transition: background-color 0.3s ease;
+}
+#reset-btn:hover {
+  background-color: #34495e;
+}
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Classic Tic-Tac-Toe</title>
+<link rel="stylesheet" href="ttt.css" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>Classic Tic-Tac-Toe</h1>
+    <div id="mode-select">
+      <label><input type="radio" name="mode" value="pvp" checked /> Player vs Player</label>
+      <label><input type="radio" name="mode" value="pvc" /> Player vs Computer</label>
+    </div>
+    <div id="board" aria-label="Tic Tac Toe Board" role="grid"></div>
+    <div id="scoreboard">
+      <div class="score" id="playerX-score">X: 0</div>
+      <div class="score" id="ties-score">Ties: 0</div>
+      <div class="score" id="playerO-score">O: 0</div>
+    </div>
+    <div id="message" aria-live="polite"></div>
+    <button id="reset-btn" aria-label="Restart Game">Restart Game</button>
+  </div>
+<script src="ttt.js"></script>
+</body>
+</html>
